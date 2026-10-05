@@ -1,6 +1,6 @@
 {
   "version": "0.6.6",
-  "status": "prepared_distribution_candidate",
+  "status": "published_distribution_documentation_revision",
   "proposed_public_repository": "fn-design-eng/PDF_Handwriting-Releases",
   "development_repository_visibility": "Private",
   "pdfium_sha256": "83BEDBA13A9A5226AC888147D7BBC87B886228C717B75F975FD225F15FC20563",
@@ -34,7 +34,8 @@
     "Application development repository and history",
     "Application source snapshot",
     "User PDFs/stamps/logs/profiles",
-    "DataClasys binaries and Windows fonts"
+    "External proprietary client binaries and Windows fonts"
   ],
-  "github_asset_name_adjustment": "ASCII aliases preserve container bytes; original packaging filenames retained above"
+  "documentation_revision": 2,
+  "revision_scope": "README.txt only; all other 768 packaged files, including EXE, DLL, license notices and corresponding sources, are byte-identical to the first published set"
 }
