@@ -1,0 +1,44 @@
+{
+  "version": "0.6.7",
+  "status": "formal_release_distribution",
+  "public_repository": "fn-design-eng/PDF_Handwriting-Releases",
+  "development_repository_visibility": "Private",
+  "pdfium_sha256": "83BEDBA13A9A5226AC888147D7BBC87B886228C717B75F975FD225F15FC20563",
+  "archives": [
+    {
+      "file": "PDF_Handwriting_0.6.7_x64_portable_github.zip",
+      "sha256": "FEE44DF59944AF6A60066D3452A0363D8E45D2F06F24A83D94BF094F7D092D4A",
+      "bytes": 13109220
+    },
+    {
+      "file": "PDF_Handwriting_0.6.7_x64_portable_github.7z",
+      "sha256": "D835C6DD74424ACC292588810DC13F057CD5362696BF7A6AE6A0EF1CDC522713",
+      "bytes": 8921777
+    }
+  ],
+  "file_count": 769,
+  "third_party_sources_sha256": "433E00139F63F0D808DC059D35F15E2875E48BBF3C0A0B9B5B997A089A2A5A11",
+  "verification": {
+    "version_match": true,
+    "zip_integrity_and_all_files_verified": true,
+    "seven_zip_integrity_and_all_files_verified": true
+  },
+  "known_limitations": [
+    "Windows/WebView2 touch keyboard automatic display is not guaranteed, including without a physical keyboard; this behavior was accepted for the formal release",
+    "Authenticode unsigned",
+    "Text/vector preservation in printing depends on fonts and PDF content"
+  ],
+  "inventory_scope": "Conservative dependency/attribution union, including build/dev candidates and fontkit reference versions; not an exact binary SBOM",
+  "public_scope": [
+    "Portable release archives and checksums",
+    "MIT license and user documentation",
+    "Build/packaging provenance",
+    "Third-party notices and corresponding sources within the archives"
+  ],
+  "not_public": [
+    "Application development repository and history",
+    "Application source snapshot",
+    "User PDFs, stamps, logs or profiles",
+    "External proprietary client binaries and Windows fonts"
+  ]
+}
