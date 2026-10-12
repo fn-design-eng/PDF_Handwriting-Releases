@@ -1,0 +1,54 @@
+{
+  "version": "0.6.9",
+  "pdfium_sha256": "83BEDBA13A9A5226AC888147D7BBC87B886228C717B75F975FD225F15FC20563",
+  "file_count": 769,
+  "assets": [
+    {
+      "name": "PDF_Handwriting_0.6.9_x64_portable_github.zip",
+      "bytes": 13144157
+    },
+    {
+      "name": "PDF_Handwriting_0.6.9_x64_portable_github.7z",
+      "bytes": 8816536
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 225,
+      "sha256": "24BF28331934B474688D91862AED18F03E3FD7640400AA8A31D5D16BBEB6A2A2"
+    },
+    {
+      "name": "PACKAGING_RECORD.json",
+      "bytes": 131884,
+      "sha256": "5A69BC19BD3CEE04B38AE5A37B094C156CD714AB6641E51BE133D6C8276CB119"
+    },
+    {
+      "name": "RELEASE_SUMMARY.txt",
+      "bytes": 1143,
+      "sha256": "2605D2FBCD15FA8F1E7549AC730A26302DB5CCA4B95CF49ABD8117F611FD0577"
+    }
+  ],
+  "source_publication": "Development source is private; third-party covered sources are included in the package.",
+  "validation": {
+    "frontend_passed": 1191,
+    "frontend_skipped": 1,
+    "rust_passed": 58,
+    "rust_ignored": 17,
+    "archives_all_files_verified": true,
+    "binary_local_path_scan": true,
+    "isolated_empty_window_startup_and_normal_close": true,
+    "native_input_automation": false,
+    "full_native_pdf_ui_retest": false
+  },
+  "archives": [
+    {
+      "file": "PDF_Handwriting_0.6.9_x64_portable_github.zip",
+      "sha256": "591D5EE2F33D80C1ABC9B45F330A4E136ED10E98F227C0BE182B052BAE5AC836",
+      "bytes": 13193190
+    },
+    {
+      "file": "PDF_Handwriting_0.6.9_x64_portable_github.7z",
+      "sha256": "6D16FE8CFE4D46460693C54C85C82533DFEB923DB16562C86085E375A1512878",
+      "bytes": 8986530
+    }
+  ]
+}
