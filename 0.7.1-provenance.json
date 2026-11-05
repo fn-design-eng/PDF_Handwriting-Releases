@@ -1,0 +1,41 @@
+{
+  "version": "0.7.1",
+  "file_count": 851,
+  "assets": [
+    {
+      "name": "PACKAGING_RECORD.json",
+      "bytes": 145875,
+      "sha256": "5FF89C071202CD76785B4117994B47CB55FA6C4B3D538D97693437559173D813"
+    },
+    {
+      "name": "PDF_Handwriting_0.7.1_x64_portable_github.7z",
+      "bytes": 13547293
+    },
+    {
+      "name": "PDF_Handwriting_0.7.1_x64_portable_github.zip",
+      "bytes": 19895878
+    },
+    {
+      "name": "RELEASE_SUMMARY.txt",
+      "bytes": 302,
+      "sha256": "4BD150ADFE01A3EB07C99ED5C83269AEED46583D71C97FA567C56BC5DE6E9D96"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 225,
+      "sha256": "FA50F91E25C293953155A97E9732F50994F09BE6B6BC6CC8B69756EF42D3F47D"
+    }
+  ],
+  "archives": [
+    {
+      "file": "PDF_Handwriting_0.7.1_x64_portable_github.zip",
+      "sha256": "C4772F73CA1FAD4B2F4D357894AE0CD497BDCFCAB735CF50F5161DFBE725FB0D",
+      "bytes": 19966492
+    },
+    {
+      "file": "PDF_Handwriting_0.7.1_x64_portable_github.7z",
+      "sha256": "AE83569043D475E49D562C143B30753FA144CA09A50DE1111A74650B7AB6B72A",
+      "bytes": 14160281
+    }
+  ]
+}
