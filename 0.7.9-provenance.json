@@ -1,0 +1,36 @@
+{
+  "version": "0.7.9",
+  "build_source_commit": "c3bbea90312e6c888c30534f4507b6547d8907cf",
+  "packaging_commit": "8c26385cb44b7ec26f4e37da69c07e8037908b32",
+  "reviewed_source": "843d10ae06a7674649aaefe99b394d39b0c6cf76",
+  "offline_help_source": "fc7cabea294c780b9c91e2fc1629aa7dcf795c5b",
+  "exe_sha256": "0943E1C35A6F070A4EB747775206DF0FE1D4CF27380CF50AB8224B83FCB81760",
+  "file_count": 994,
+  "assets": [
+    {
+      "name": "PACKAGING_RECORD.json",
+      "bytes": 169946,
+      "sha256": "D833401A57114837EAEC5849935953E255DF7A05CBF0C2C1AD1696DE17578578"
+    },
+    {
+      "name": "PDF_Handwriting_0.7.9_x64_portable_github.7z",
+      "bytes": 59117281,
+      "sha256": "D4E25E540A506785A549A426EB7A77F2F426F21E53FD66655E057D22E13F8A05"
+    },
+    {
+      "name": "PDF_Handwriting_0.7.9_x64_portable_github.zip",
+      "bytes": 75001841,
+      "sha256": "F9014F128C49535A87BE46A547BDC47209A1BCB81AEDCF49A261CA0091DBFC8C"
+    },
+    {
+      "name": "RELEASE_SUMMARY.txt",
+      "bytes": 306,
+      "sha256": "0F784C1C55C1D64695D754810C1F58FEF2416FB8FCED33B0BAC0B590E064E0E1"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 225,
+      "sha256": "32D52A347C6224F86CD40F5F598F1E74AB435A1201B44BD55B837081852C8B66"
+    }
+  ]
+}
