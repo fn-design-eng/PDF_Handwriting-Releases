@@ -1,0 +1,73 @@
+{
+  "version": "0.8.4",
+  "file_count": 999,
+  "assets": [
+    {
+      "name": "PACKAGING_RECORD.json",
+      "bytes": 171075,
+      "sha256": "2713DF2BFDC6CBB243D807C69DBCC625AE8FAA900F8659E8B89C82400CF7B01F"
+    },
+    {
+      "name": "PDF_Handwriting-update.txt",
+      "bytes": 272,
+      "sha256": "779F08D1A1E9B7C3401FBDBDC3440D2FF7A93EB33FC8556147C69FED4A5BB3F8"
+    },
+    {
+      "name": "PDF_Handwriting-update.txt.minisig",
+      "bytes": 288,
+      "sha256": "1B73B3CEEFC91BEE464CF54AE7B3087A072C14C1CAF7D0CEF327832050668B45"
+    },
+    {
+      "name": "PDF_Handwriting_0.8.4_x64_portable_github.7z",
+      "bytes": 61979027,
+      "sha256": "05A45400D6831720A8963B68D754D4525597ED258F5C06BC7DBECD4A71B22C49"
+    },
+    {
+      "name": "PDF_Handwriting_0.8.4_x64_portable_github.zip",
+      "bytes": 78449598,
+      "sha256": "A3D4AB228F9E7013FE1C1A3471EFD66F99B40CE6910D82944E562BE64ED89B37"
+    },
+    {
+      "name": "PDF_Handwriting_0.8.4_x64_setup.exe",
+      "bytes": 64506632,
+      "sha256": "1AF80751DA6677A986E9267CCD9ECFE8C743AC7621D4807F78E1B71E1087708A"
+    },
+    {
+      "name": "RELEASE_SUMMARY.txt",
+      "bytes": 2183,
+      "sha256": "A67D5428407D7BD84FCF21E3F268A7DE6663B8EF509620899CEAD3EED4EA6BBE"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 524,
+      "sha256": "68124A5BE874F81F0CD952120B708C4472CB9CF354CACDAE6BA188E4FD1647D8"
+    }
+  ],
+  "archives": [
+    {
+      "file": "PDF_Handwriting_0.8.4_x64_portable_github.zip",
+      "sha256": "A3D4AB228F9E7013FE1C1A3471EFD66F99B40CE6910D82944E562BE64ED89B37",
+      "bytes": 78449598
+    },
+    {
+      "file": "PDF_Handwriting_0.8.4_x64_portable_github.7z",
+      "sha256": "05A45400D6831720A8963B68D754D4525597ED258F5C06BC7DBECD4A71B22C49",
+      "bytes": 61979027
+    },
+    {
+      "file": "PDF_Handwriting_0.8.4_x64_setup.exe",
+      "sha256": "1AF80751DA6677A986E9267CCD9ECFE8C743AC7621D4807F78E1B71E1087708A",
+      "bytes": 64506632
+    },
+    {
+      "file": "PDF_Handwriting-update.txt",
+      "sha256": "779F08D1A1E9B7C3401FBDBDC3440D2FF7A93EB33FC8556147C69FED4A5BB3F8",
+      "bytes": 272
+    },
+    {
+      "file": "PDF_Handwriting-update.txt.minisig",
+      "sha256": "1B73B3CEEFC91BEE464CF54AE7B3087A072C14C1CAF7D0CEF327832050668B45",
+      "bytes": 288
+    }
+  ]
+}
